@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MathCore/MathCore.vcxproj" Id="6073d78b-959b-4f30-9e75-c7b013cc5bf1" />
+  <Project Path="MathModel/MathModel.vcxproj" Id="7470dc91-095f-42e8-9d73-cbdb3bbbd776" />
+</Solution>
